@@ -1,0 +1,242 @@
+From: <Saved by Blink>
+Snapshot-Content-Location: https://ravikishor098-ship-it.github.io/https-cool-butterfly-eaa1.ravikishor098.workers.dev-tools/
+Subject: =?utf-8?Q?Free=20Online=20Tools=20=E2=80=93=20Photo=20Resizer=20for=20Sar?=
+ =?utf-8?Q?kari=20Forms,=20Age=20&=20EMI=20Calculator,=20Image=20to=20PDF?=
+Date: Sat, 19 Dec 2026 06:53:23 GMT
+MIME-Version: 1.0
+Content-Type: multipart/related;
+	type="text/html";
+	boundary="----MultipartBoundary--P35AWwO8qFoG4N99SFPLsWPAIxxehUruWiJaje1X68----"
+
+
+------MultipartBoundary--P35AWwO8qFoG4N99SFPLsWPAIxxehUruWiJaje1X68----
+Content-Type: text/html
+Content-ID: <frame-3FE2324411537DC58D85D918025508DE@mhtml.blink>
+Content-Transfer-Encoding: binary
+Content-Location: https://ravikishor098-ship-it.github.io/https-cool-butterfly-eaa1.ravikishor098.workers.dev-tools/
+
+<!DOCTYPE html><html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><link rel="stylesheet" type="text/css" href="cid:css-f46a3f42-c150-468c-9ac3-c440922ad5bb@mhtml.blink" />
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free Online Tools – Photo Resizer for Sarkari Forms, Age &amp; EMI Calculator, Image to PDF</title>
+<meta name="description" content="Free private online tools: resize photos under 20KB, 50KB or 100KB for government forms, calculate exact age, compute loan EMI and convert images to PDF. Files never leave your browser.">
+<meta name="keywords" content="sarkari form photo resizer, compress image to 20kb, 50kb, 100kb, age calculator, emi calculator, image to pdf, free online tools">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#14213d">
+<link rel="canonical" href="https://www.example.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Free Online Tools – Photo Resizer, Age &amp; EMI Calculator, Image to PDF">
+<meta property="og:description" content="Four free tools that run entirely in your browser. No uploads, no sign-up.">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%9B%A0%EF%B8%8F%3C/text%3E%3C/svg%3E">
+
+
+</head>
+<body>
+<header><div class="wrap">
+  <div class="logo">Quick<span>Kit</span> Tools</div>
+  <nav aria-label="Site"><a href="https://ravikishor098-ship-it.github.io/https-cool-butterfly-eaa1.ravikishor098.workers.dev-tools/#tools">Tools</a><a href="https://ravikishor098-ship-it.github.io/https-cool-butterfly-eaa1.ravikishor098.workers.dev-tools/#about">About</a><a href="https://ravikishor098-ship-it.github.io/https-cool-butterfly-eaa1.ravikishor098.workers.dev-tools/#privacy">Privacy</a><a href="https://ravikishor098-ship-it.github.io/https-cool-butterfly-eaa1.ravikishor098.workers.dev-tools/#contact">Contact</a></nav>
+</div></header>
+
+<main class="wrap" id="tools">
+  <div class="hero">
+    <h1>Free online tools that stay on your device</h1>
+    <p>Resize photos for government forms, check your exact age, plan a loan and turn images into a PDF. No sign-up, no uploads.</p>
+    <span class="badge">100% in-browser: your files never leave your phone or computer</span>
+  </div>
+
+  <div class="tabs" role="tablist" aria-label="Tools">
+    <button role="tab" aria-selected="true" data-t="photo">Photo Resizer</button>
+    <button role="tab" aria-selected="false" data-t="age">Age Calculator</button>
+    <button role="tab" aria-selected="false" data-t="emi">EMI Calculator</button>
+    <button role="tab" aria-selected="false" data-t="pdf">Image to PDF</button>
+  </div>
+
+  <!-- 1 PHOTO RESIZER -->
+  <div class="panel on" id="photo" role="tabpanel">
+    <h2>Sarkari Form Photo Resizer</h2>
+    <p class="sub">Compress a photo or signature to a target file size for job, exam and scheme forms.</p>
+    <label class="drop" id="pDrop">Tap to choose an image, or drop it here (JPG, PNG, WebP)<input type="file" id="pFile" accept="image/*"></label>
+    <div class="row">
+      <div><label for="pSize">Maximum file size</label>
+        <select id="pSize"><option value="20">Under 20 KB</option><option value="50" selected="">Under 50 KB</option><option value="100">Under 100 KB</option></select></div>
+      <div><label for="pDim">Dimensions (optional)</label>
+        <select id="pDim"><option value="">Keep original proportions</option><option value="200x230">200 × 230 px (photo)</option><option value="140x60">140 × 60 px (signature)</option><option value="413x531">413 × 531 px (35×45 mm)</option></select></div>
+    </div>
+    <button class="btn" id="pGo" disabled="">Resize image</button>
+    <div class="out" id="pOut" aria-live="polite"></div>
+  </div>
+
+  <!-- 2 AGE -->
+  <div class="panel" id="age" role="tabpanel">
+    <h2>Exact Age Calculator</h2>
+    <p class="sub">Your age in years, months and days, on today's date or any date you choose.</p>
+    <div class="row">
+      <div><label for="aDob">Date of birth</label><input type="date" id="aDob" max="2026-12-19"></div>
+      <div><label for="aOn">Age as on</label><input type="date" id="aOn"></div>
+    </div>
+    <button class="btn" id="aGo">Calculate age</button>
+    <div class="out" id="aOut" aria-live="polite"></div>
+  </div>
+
+  <!-- 3 EMI -->
+  <div class="panel" id="emi" role="tabpanel">
+    <h2>Loan EMI Calculator</h2>
+    <p class="sub">Monthly instalment, total interest and total payment for any loan.</p>
+    <label for="eP">Loan amount (₹)</label><input type="number" id="eP" min="0" inputmode="decimal" value="500000">
+    <div class="row">
+      <div><label for="eR">Interest rate (% per year)</label><input type="number" id="eR" min="0" step="0.01" inputmode="decimal" value="9.5"></div>
+      <div><label for="eT">Tenure</label>
+        <div class="row" style="gap:8px"><input type="number" id="eT" min="1" inputmode="numeric" value="5"><select id="eU" aria-label="Tenure unit"><option value="y">Years</option><option value="m">Months</option></select></div></div>
+    </div>
+    <button class="btn" id="eGo">Calculate EMI</button>
+    <div class="out" id="eOut" aria-live="polite"></div>
+  </div>
+
+  <!-- 4 PDF -->
+  <div class="panel" id="pdf" role="tabpanel">
+    <h2>Image to PDF Converter</h2>
+    <p class="sub">Combine one or more images into a single A4 PDF, one image per page.</p>
+    <label class="drop" id="fDrop">Tap to choose images, or drop them here<input type="file" id="fFile" accept="image/*" multiple=""></label>
+    <ul class="files" id="fList"></ul>
+    <button class="btn" id="fGo" disabled="">Create PDF</button>
+    <div class="out" id="fOut" aria-live="polite"></div>
+  </div>
+</main>
+
+<div class="wrap info">
+  <section id="about"><h2>About Us</h2>
+    <p>QuickKit Tools offers small, fast utilities for everyday paperwork: form photos, age proofs, loan planning and document PDFs. Every tool runs inside your browser, so it works quickly and keeps your files private.</p></section>
+  <section id="privacy"><h2>Privacy Policy</h2>
+    <p>Images and dates you enter are processed only in your browser using JavaScript. We do not upload, store or view your files or inputs. We do not require an account.</p>
+    <p>If we add advertising or analytics in future, those services may use cookies, and this policy will be updated to say so. Continued use of the site means you accept this policy.</p></section>
+  <section id="disclaimer"><h2>Disclaimer</h2>
+    <p>Results are provided for general information. The EMI figures are estimates; your lender's final schedule, fees and rounding may differ. Always check the photo size, dimensions and format rules on the official form or portal before submitting. We are not affiliated with any government body or bank.</p></section>
+  <section id="contact"><h2>Contact Us</h2>
+    <p>Questions, bug reports or ideas for a new tool? Write to <a href="mailto:contact@example.com" style="color:var(--acc)">contact@example.com</a>. We usually reply within two working days.</p></section>
+</div>
+<footer>© <span id="yr">2026</span> QuickKit Tools. All processing happens in your browser.</footer>
+
+
+
+
+</body></html>
+------MultipartBoundary--P35AWwO8qFoG4N99SFPLsWPAIxxehUruWiJaje1X68----
+Content-Type: text/css
+Content-Transfer-Encoding: binary
+Content-Location: cid:css-f46a3f42-c150-468c-9ac3-c440922ad5bb@mhtml.blink
+
+@charset "utf-8";
+
+:root { --bg: #f3f5f8; --card: #fff; --ink: #14213d; --mute: #5b6577; --line: #d9dfe8; --acc: #0b7a6b; --accInk: #fff; --warn: #b45f06; --soft: #e6f3f1; }
+
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #0e1522; --card: #17202f; --ink: #e8edf5; --mute: #9aa6ba; --line: #2a3649; --acc: #3cc2ae; --accInk: #06201b; --warn: #f0a84a; --soft: #12302d; }
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body { margin: 0px; background: var(--bg); color: var(--ink); font: 16px / 1.6 system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif; }
+
+header { background: rgb(20, 33, 61); color: rgb(255, 255, 255); padding: 14px 16px; }
+
+.wrap { max-width: 900px; margin: 0px auto; padding: 0px 16px; }
+
+header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding: 0px; }
+
+.logo { font-weight: 800; font-size: 1.25rem; letter-spacing: -0.01em; }
+
+.logo span { color: rgb(245, 166, 35); }
+
+header nav a { color: rgb(207, 216, 230); text-decoration: none; margin-left: 14px; font-size: 0.9rem; }
+
+header nav a:hover { color: rgb(255, 255, 255); }
+
+.hero { padding: 28px 0px 8px; }
+
+h1 { font-size: clamp(1.5rem, 5vw, 2.2rem); line-height: 1.2; margin: 0px 0px 8px; letter-spacing: -0.02em; }
+
+.hero p { margin: 0px; color: var(--mute); max-width: 60ch; }
+
+.badge { display: inline-block; margin-top: 12px; background: var(--soft); color: var(--acc); border: 1px solid var(--acc); padding: 3px 10px; border-radius: 99px; font-size: 0.82rem; font-weight: 600; }
+
+.tabs { display: flex; gap: 8px; overflow-x: auto; padding: 18px 0px 10px; scrollbar-width: thin; }
+
+.tabs button { flex: 0 0 auto; border: 1px solid var(--line); background: var(--card); color: var(--ink); padding: 10px 14px; border-radius: 10px; font-style: inherit; font-variant: inherit; font-stretch: inherit; font-size: inherit; line-height: inherit; font-family: inherit; font-optical-sizing: inherit; font-size-adjust: inherit; font-kerning: inherit; font-feature-settings: inherit; font-variation-settings: inherit; font-language-override: inherit; font-weight: 600; cursor: pointer; }
+
+.tabs button[aria-selected="true"] { background: var(--acc); color: var(--accInk); border-color: var(--acc); }
+
+:focus-visible { outline: 3px solid rgb(245, 166, 35); outline-offset: 2px; }
+
+.panel { display: none; background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 20px; }
+
+.panel.on { display: block; }
+
+.panel h2 { margin: 0px 0px 4px; font-size: 1.3rem; }
+
+.sub { color: var(--mute); margin: 0px 0px 16px; font-size: 0.95rem; }
+
+label { display: block; font-weight: 600; font-size: 0.9rem; margin: 12px 0px 4px; }
+
+input, select { width: 100%; padding: 11px 12px; border: 1px solid var(--line); border-radius: 8px; background: var(--bg); color: var(--ink); font: inherit; }
+
+.row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+
+@media (max-width: 520px) {
+  .row { grid-template-columns: 1fr; }
+}
+
+.btn { display: inline-block; margin-top: 16px; padding: 12px 20px; border: 0px; border-radius: 9px; background: var(--acc); color: var(--accInk); font-style: inherit; font-variant: inherit; font-stretch: inherit; font-size: inherit; line-height: inherit; font-family: inherit; font-optical-sizing: inherit; font-size-adjust: inherit; font-kerning: inherit; font-feature-settings: inherit; font-variation-settings: inherit; font-language-override: inherit; font-weight: 700; cursor: pointer; text-decoration: none; }
+
+.btn.alt { background: none; color: var(--ink); border: 1px solid var(--line); margin-left: 8px; }
+
+.btn[disabled] { opacity: 0.5; cursor: not-allowed; }
+
+.out { margin-top: 16px; padding: 14px; border-radius: 10px; background: var(--soft); border: 1px solid var(--line); }
+
+.out:empty { display: none; }
+
+.big { font-size: 1.5rem; font-weight: 800; color: var(--acc); }
+
+.grid3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; }
+
+.grid3 div { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 10px; }
+
+.grid3 small { color: var(--mute); display: block; }
+
+.err { color: var(--warn); font-weight: 600; }
+
+.drop { border: 2px dashed var(--line); border-radius: 12px; padding: 22px; text-align: center; color: var(--mute); cursor: pointer; }
+
+.drop:hover, .drop.over { border-color: var(--acc); }
+
+.drop input { display: none; }
+
+img.prev { max-width: 100%; max-height: 260px; border-radius: 8px; border: 1px solid var(--line); margin-top: 10px; }
+
+.files { list-style: none; padding: 0px; margin: 12px 0px 0px; }
+
+.files li { display: flex; align-items: center; gap: 10px; padding: 8px; border: 1px solid var(--line); border-radius: 8px; margin-bottom: 6px; }
+
+.files img { width: 44px; height: 44px; object-fit: cover; border-radius: 6px; }
+
+.files span { flex: 1 1 0%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 0.9rem; }
+
+.files button { border: 0px; background: none; color: var(--warn); font-weight: 700; cursor: pointer; font-size: 1.1rem; }
+
+.info { padding: 34px 0px 8px; }
+
+.info section { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 20px; margin-bottom: 14px; }
+
+.info h2 { margin: 0px 0px 8px; font-size: 1.15rem; }
+
+.info p, .info li { color: var(--mute); margin: 6px 0px; }
+
+footer { text-align: center; color: var(--mute); padding: 20px 16px 36px; font-size: 0.88rem; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
+------MultipartBoundary--P35AWwO8qFoG4N99SFPLsWPAIxxehUruWiJaje1X68------
