@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ravikishor098-ship-it.github.io/https-cool-butterfly-eaa1.ravikishor098.workers.dev-tools/sitemap.xml
